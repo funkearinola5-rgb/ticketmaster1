@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Events Search</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="panel">
+    <h1>Events Search</h1>
+    <hr class="sep" />
+
+    <form id="searchForm">
+      <div class="row">
+        <label for="keyword">Keyword<span class="req">*</span></label>
+        <input id="keyword" name="keyword" type="text" required />
+      </div>
+
+      <div class="row two">
+        <div class="col">
+          <label for="distance">Distance(miles)</label>
+          <input id="distance" name="distance" type="number" min="0" step="1" placeholder="10" class="nudge-down" />
+        </div>
+        <div class="col">
+          <label for="category">Category<span class="req">*</span></label>
+          <select id="category" name="category" class="nudge-down" required>
+            <option value="Default" selected>Default</option>
+            <option value="Music">Music</option>
+            <option value="Sports">Sports</option>
+            <option value="Arts &amp; Theatre">Arts &amp; Theatre</option> <!--<option value="Arts &amp; Theatre">Arts & Theatre</option> -->
+            <option value="Film">Film</option>
+            <option value="Miscellaneous">Miscellaneous</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="labelline">
+          <label for="location">Location<span class="req" id="locReq">*</span></label>
+          <label class="auto">
+            <input id="autodetect" type="checkbox" />
+            Auto-detect location
+          </label>
+        </div>
+        <input id="location" name="location" type="text" required />
+      </div>
+
+      <div class="buttons">
+        <button id="btnSearch" class="primary" type="submit">SEARCH</button>
+        <button id="btnClear" class="secondary" type="button">CLEAR</button>
+      </div>
+    </form>
+  </div>
+
+  <section class="results" id="results"></section>
+  <section class="details" id="details"></section>
+</body>
+</html>

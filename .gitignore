@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+.env
+.venv/
+venv/
+env/
+instance/
+*.sqlite3
+
+# macOS / Windows cruft
+.DS_Store
+Thumbs.db
+
+# Node / frontend caches (if any)
+node_modules/
+dist/
